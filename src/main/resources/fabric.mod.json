@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "shapeshifter",
+  "version": "${version}",
+  "name": "Shapeshifter",
+  "description": "Turn into any mob you have defeated, with transformation animations, variants and the mob's own abilities.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.shapeshifter.Shapeshifter"],
+    "client": ["dev.shapeshifter.client.ShapeshifterClient"]
+  },
+  "mixins": [
+    "shapeshifter.mixins.json",
+    { "config": "shapeshifter.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

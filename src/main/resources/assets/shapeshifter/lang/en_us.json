@@ -1,0 +1,31 @@
+{
+  "key.category.shapeshifter.main": "Shapeshifter",
+  "key.shapeshifter.menu": "Open morph menu",
+  "key.shapeshifter.ability": "Use mob ability",
+
+  "shapeshifter.screen.title": "Choose a form",
+  "shapeshifter.screen.empty": "Defeat mobs to unlock their forms",
+  "shapeshifter.transform": "Transform",
+  "shapeshifter.human": "Human form",
+  "shapeshifter.style": "Style: %s",
+  "shapeshifter.baby.on": "Baby: on",
+  "shapeshifter.baby.off": "Baby: off",
+
+  "shapeshifter.unlocked": "Unlocked form: %s",
+  "shapeshifter.locked": "You haven't unlocked %s yet",
+  "shapeshifter.now": "Now: %s (ability: %s)",
+  "shapeshifter.recharging": "Ability recharging (%ss)",
+  "shapeshifter.creative_only": "Only available in creative mode",
+  "shapeshifter.unlocked_all": "Unlocked every form",
+
+  "shapeshifter.ability.creeper": "Explode",
+  "shapeshifter.ability.enderman": "Teleport",
+  "shapeshifter.ability.fire_burst": "Fire burst",
+  "shapeshifter.ability.slam": "Ground slam",
+  "shapeshifter.ability.ink": "Ink cloud",
+  "shapeshifter.ability.venom": "Venom",
+  "shapeshifter.ability.withering": "Wither touch",
+  "shapeshifter.ability.dash": "Dash",
+  "shapeshifter.ability.heal": "Regenerate",
+  "shapeshifter.ability.surge": "Surge"
+}
